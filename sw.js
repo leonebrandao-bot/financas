@@ -1,5 +1,5 @@
 // Ao mudar qualquer arquivo do app, aumente a versão abaixo para o celular baixar a atualização.
-const VERSAO = 'financas-v1';
+const VERSAO = 'financas-v3';
 const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
